@@ -6,9 +6,9 @@ Acá solo se publican paquetes ya compilados. El código fuente vive en otro rep
 
 ## Descargar EXO para Windows
 
-**https://exoapp.com.ar/descargar** (archivo directo: [`EXO-Setup.exe`](EXO-Setup.exe), versión 1.2.7)
+**https://exoapp.com.ar/descargar** (archivo directo: [`EXO-Setup.exe`](EXO-Setup.exe), versión 1.2.9)
 
-SHA-256: `2af9187f24845f1968e3703bdde4097274ebc18513852ba4593cb86c72a23812`
+SHA-256: `7cdf63c4f6d35c231b9b6aee6f760ec2838ac730bce018e97beb80874088d568`
 
 Una vez instalado, EXO se actualiza solo desde la app.
 
